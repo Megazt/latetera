@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Diario</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff;
+            color: #222;
+        }
+
+        header {
+            padding: 25px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        header h1 { font-size: 32px; }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        nav a {
+            color: #222;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .noticia-principal {
+            width: 100%;
+            min-height: 300px;
+            border: 1px solid #ddd;
+            margin-bottom: 30px;
+            padding: 20px;
+        }
+
+        .noticias {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .noticia {
+            min-height: 200px;
+            border: 1px solid #ddd;
+            padding: 15px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 25px;
+            text-align: center;
+            border-top: 1px solid #ddd;
+        }
+
+        @media (max-width: 700px) {
+            .noticias { grid-template-columns: 1fr; }
+            nav { gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1></h1>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Nacional</a>
+        <a href="#">Internacional</a>
+        <a href="#">Política</a>
+        <a href="#">Economía</a>
+        <a href="#">Cultura</a>
+    </nav>
+
+    <main>
+        <section class="noticia-principal">
+            <!-- NOTICIA DESTACADA -->
+        </section>
+
+        <section class="noticias">
+            <article class="noticia"><!-- NOTICIA 1 --></article>
+            <article class="noticia"><!-- NOTICIA 2 --></article>
+            <article class="noticia"><!-- NOTICIA 3 --></article>
+        </section>
+    </main>
+
+    <footer>
+        <!-- INFORMACIÓN DEL MEDIO -->
+    </footer>
+</body>
+</html>
